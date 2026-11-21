@@ -1,0 +1,7 @@
+圆的几何专题
+
+解压后双击 math-circle-topics.html 打开目录。
+每个专题的 worksheet 是题目卷，answers 是独立答案册。
+各文件无需网络，支持深色主题和A4打印。
+math-circle-vector-diagrams.html 是矢量图册；svg 文件夹含29幅图源。
+内容调整与校验说明见 math-circle-checks.md。
