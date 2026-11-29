@@ -157,7 +157,7 @@ function stopSpeech(reason='已停止，可点击重播'){
 }
 function modelBytes(){if(!speech.model){const s=atob($('tiny-model').textContent.trim());const bytes=new Uint8Array(s.length);for(let i=0;i<s.length;i++)bytes[i]=s.charCodeAt(i);speech.model=bytes;}return speech.model;}
 async function speakWord(i){
- const r=typeof i==='string'?null:DATA[i],text=typeof i==='string'?i.trim():spokenText(r[2]);if(!text){soundStatus('这个词条没有可朗读的英文');return;}speech.last=i;
+ const r=typeof i==='string'?null:DATA[i],text=typeof i==='string'?i.trim():spokenText(r[2]);if(!text){soundStatus('这个词条没有可朗读的英文');return;}
  if(SPEECH_PREVIEW){soundStatus('内联预览不加载音频模型，请使用完整版');openDialog(\`<div class="eyebrow">LOCAL PRONUNCIATION</div><h2 id="dialog-title">在完整版里听见单词</h2><p class="source-text">本预览受聊天页面的512KB与无网络/媒体限制，不包含约8MB的模型，也不会假装播放。</p><div class="metadata">发音内容：<strong lang="en">\${esc(text)}</strong><br>声音：\${speech.voice==='F2'?'美式女声 F2':'美式男声 M2'} · 语速 \${speech.speed}×<br>技术：tiny-voca Web SDK v0.1.0，本地模型推理 + Web Audio。</div><p class="source-text">下载随附的 wordspace-memory-illustrated-offline.html，用本地浏览器打开；推荐通过 localhost 运行。无需账号或外网。</p>\`);return;}
  stopSpeech('准备发音…');speech.last=i;const token=++speech.token;
  if(!window.TinyVocaWeb||!window.AudioContext||!window.Worker||!window.DecompressionStream){soundStatus('当前浏览器缺少Web Audio / Worker / DecompressionStream，请用新版Chrome或Edge');return;}
