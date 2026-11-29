@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">拾词 · 微笑的单词小书灵</title>
+  <desc id="desc">浅暖色方形底上的青绿色打开书本，明亮眼睛、微笑和橙黄色小星星。原创应用图标。</desc>
+  <defs>
+    <linearGradient id="warm" x2=".8" y2="1"><stop stop-color="#fff8e8"/><stop offset="1" stop-color="#ffe9bd"/></linearGradient>
+    <linearGradient id="cover" x2="0" y2="1"><stop stop-color="#27988b"/><stop offset="1" stop-color="#126b65"/></linearGradient>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#fff8e9"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#warm)"/>
+  <circle cx="251" cy="257" r="178" fill="#ffffff" opacity=".38"/>
+  <ellipse cx="256" cy="390" rx="151" ry="17" fill="#d6ad70" opacity=".2"/>
+  <path d="M95 183Q171 147 256 187Q341 147 417 183L417 359Q343 340 273 376Q256 385 239 376Q169 340 95 359Z" fill="url(#cover)" stroke="#126b65" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M109 174Q175 151 256 193L256 350Q188 313 109 334Z" fill="url(#paper)" stroke="#126b65" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M403 174Q337 151 256 193L256 350Q324 313 403 334Z" fill="url(#paper)" stroke="#126b65" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M256 199V344" stroke="#e6d8b9" stroke-width="5" stroke-linecap="round"/>
+  <path d="M132 194Q157 190 175 196M132 208Q148 206 159 209M336 196Q355 190 380 194M354 209Q367 206 380 208" fill="none" stroke="#dfd4b9" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="187" cy="250" rx="17" ry="23" fill="#163f3d"/>
+  <ellipse cx="325" cy="250" rx="17" ry="23" fill="#163f3d"/>
+  <ellipse cx="182" cy="242" rx="5" ry="7" fill="#ffffff"/>
+  <ellipse cx="320" cy="242" rx="5" ry="7" fill="#ffffff"/>
+  <ellipse cx="158" cy="279" rx="17" ry="9" fill="#f4aa83"/>
+  <ellipse cx="354" cy="279" rx="17" ry="9" fill="#f4aa83"/>
+  <path d="M231 280Q256 309 281 280" fill="none" stroke="#163f3d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M260 359L278 352V392L269 386L260 395Z" fill="#efa84b" stroke="#db8b32" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M388 106L398 124L419 127L404 143L407 164L388 154L369 164L372 143L357 127L378 124Z" fill="#f6b43d" stroke="#de8c2d" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M386 118L389 128L398 130" fill="none" stroke="#ffe9a6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M121 123V143M111 133H131" stroke="#e9a34d" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="330" cy="111" r="6" fill="#58a99a"/>
+</svg>
