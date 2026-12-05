@@ -1,0 +1,4190 @@
+{
+  "shoulder": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "sh",
+        "meaning": "发 /ʃ/，像“嘘”的开头音"
+      },
+      {
+        "letters": "oul",
+        "meaning": "这里发 /əʊl/"
+      },
+      {
+        "letters": "der",
+        "meaning": "这里发 /də/（英式）"
+      }
+    ],
+    "note": "这是完整词“肩膀”。不能把 should（应该）+ er 当成它的真实构词；各拼读块没有“肩膀”的独立含义。"
+  },
+  "toe": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "t",
+        "meaning": "发 /t/"
+      },
+      {
+        "letters": "oe",
+        "meaning": "这里合起来发 /əʊ/"
+      }
+    ],
+    "note": "表示脚趾；oe 是元音字母组合，不是“脚趾”词根。"
+  },
+  "cough": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "c",
+        "meaning": "发 /k/"
+      },
+      {
+        "letters": "ou",
+        "meaning": "这里发 /ɒ/（英式）"
+      },
+      {
+        "letters": "gh",
+        "meaning": "这里发 /f/"
+      }
+    ],
+    "note": "表示咳嗽。ough 在不同单词中读音不同，不能统一读成一个音。"
+  },
+  "X-ray": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "X",
+        "meaning": "字母 X，表示这种射线的名称"
+      },
+      {
+        "letters": "ray",
+        "meaning": "射线、光线"
+      }
+    ],
+    "note": "X + ray = X 射线；连字符连接两部分。"
+  },
+  "illness": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "ill",
+        "meaning": "生病的"
+      },
+      {
+        "letters": "-ness",
+        "meaning": "状态或性质，构成名词"
+      }
+    ],
+    "note": "ill + ness = 生病的状态 → 疾病。"
+  },
+  "hurt": {
+    "kind": "不规则词形",
+    "parts": [
+      {
+        "letters": "h",
+        "meaning": "发 /h/"
+      },
+      {
+        "letters": "ur",
+        "meaning": "这里发 /ɜː/（英式）"
+      },
+      {
+        "letters": "t",
+        "meaning": "发 /t/"
+      }
+    ],
+    "note": "hurt 是“使疼痛、使受伤”；原形、过去式和过去分词都是 hurt，并不是加后缀形成过去式。"
+  },
+  "parrot": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "par",
+        "meaning": "重读部分 /pær/"
+      },
+      {
+        "letters": "rot",
+        "meaning": "非重读部分 /ət/"
+      }
+    ],
+    "note": "整个词表示鹦鹉；这里的 par、rot 是拼读块，不分别表示动物部位。"
+  },
+  "owl": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "ow",
+        "meaning": "这里发 /aʊ/"
+      },
+      {
+        "letters": "l",
+        "meaning": "发 /l/"
+      }
+    ],
+    "note": "整个词表示猫头鹰。ow 还可在其他词中读 /əʊ/，需要结合单词记。"
+  },
+  "giraffe": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "gi",
+        "meaning": "这里发 /dʒə/"
+      },
+      {
+        "letters": "raffe",
+        "meaning": "重读部分 /rɑːf/（英式）"
+      }
+    ],
+    "note": "表示长颈鹿；来自借入词，末尾 e 不发音，不能把 raff 当成“长颈”词根。"
+  },
+  "rat": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "r",
+        "meaning": "发 /r/"
+      },
+      {
+        "letters": "a",
+        "meaning": "发 /æ/"
+      },
+      {
+        "letters": "t",
+        "meaning": "发 /t/"
+      }
+    ],
+    "note": "整个词表示老鼠；三个字母是发音单位，不各自带有词义。"
+  },
+  "turtle": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "tur",
+        "meaning": "重读部分 /tɜː/（英式）"
+      },
+      {
+        "letters": "tle",
+        "meaning": "结尾 /təl/"
+      }
+    ],
+    "note": "整个词表示乌龟；-tle 不是表示“龟”的后缀。"
+  },
+  "mouse": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "m",
+        "meaning": "发 /m/"
+      },
+      {
+        "letters": "ou",
+        "meaning": "这里发 /aʊ/"
+      },
+      {
+        "letters": "se",
+        "meaning": "这里发 /s/，e 不单独发音"
+      }
+    ],
+    "note": "表示老鼠；复数是 mice，属于不规则变化。"
+  },
+  "beast": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "b",
+        "meaning": "发 /b/"
+      },
+      {
+        "letters": "ea",
+        "meaning": "这里发 /iː/"
+      },
+      {
+        "letters": "st",
+        "meaning": "发 /st/"
+      }
+    ],
+    "note": "整个词表示野兽；ea 是发音组合，不表示“兽”。"
+  },
+  "dragon": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "drag",
+        "meaning": "重读部分 /dræɡ/"
+      },
+      {
+        "letters": "on",
+        "meaning": "非重读部分 /ən/"
+      }
+    ],
+    "note": "整个词表示龙；虽然开头看起来像 drag（拖），但不是“拖 + on”的构词。"
+  },
+  "monster": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "mon",
+        "meaning": "重读部分 /mɒn/（英式）"
+      },
+      {
+        "letters": "ster",
+        "meaning": "结尾 /stə/（英式）"
+      }
+    ],
+    "note": "整个词表示怪物；不能把 mon 解释成“月亮”，或把 -ster 随意解释成怪物后缀。"
+  },
+  "tangerine": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "tan",
+        "meaning": "开头 /tæn/"
+      },
+      {
+        "letters": "ger",
+        "meaning": "中间 /dʒə/"
+      },
+      {
+        "letters": "ine",
+        "meaning": "重读结尾 /iːn/"
+      }
+    ],
+    "note": "整个词表示橘子；重音在最后一部分。这些拼读块不分别表示水果特征。"
+  },
+  "onion": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "on",
+        "meaning": "这里发 /ʌn/"
+      },
+      {
+        "letters": "ion",
+        "meaning": "这里发 /jən/"
+      }
+    ],
+    "note": "整个词表示洋葱；这里的 ion 不是“离子”，也不是可直接按含义拆开的后缀。"
+  },
+  "carrot": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "car",
+        "meaning": "重读部分 /kær/"
+      },
+      {
+        "letters": "rot",
+        "meaning": "非重读部分 /ət/"
+      }
+    ],
+    "note": "整个词表示胡萝卜；不能解释成 car（汽车）+ rot（腐烂）。"
+  },
+  "sausage": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "sau",
+        "meaning": "这里发 /sɒ/（英式）"
+      },
+      {
+        "letters": "sage",
+        "meaning": "这里发 /sɪdʒ/"
+      }
+    ],
+    "note": "整个词表示香肠；sau、sage 不分别表示“肉”和“肠”。"
+  },
+  "chopsticks": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "chop",
+        "meaning": "本词中历史上取“快”的意思"
+      },
+      {
+        "letters": "stick",
+        "meaning": "细棍、棒"
+      },
+      {
+        "letters": "-s",
+        "meaning": "复数，表示多根"
+      }
+    ],
+    "note": "chopstick 是一根筷子，chopsticks 通常表示一双筷子。这里 chop 不按现代常见的“砍”来直译。"
+  },
+  "coconut": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "coco",
+        "meaning": "椰子相关的词干，源自借入词"
+      },
+      {
+        "letters": "nut",
+        "meaning": "坚果"
+      }
+    ],
+    "note": "coco + nut 组成 coconut；不要把 coco 解释成 cocoa（可可）。"
+  },
+  "greens": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "green",
+        "meaning": "绿色的、绿色植物"
+      },
+      {
+        "letters": "-s",
+        "meaning": "复数词尾"
+      }
+    ],
+    "note": "greens 在食物语境中表示绿叶蔬菜，并不是所有绿色物品。"
+  },
+  "candies": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "cand",
+        "meaning": "来自 candy 的词干部分"
+      },
+      {
+        "letters": "ies",
+        "meaning": "candy 的 y 改成 ies，表示复数"
+      }
+    ],
+    "note": "单数 candy（糖果）；辅音字母 + y 结尾的名词，复数常把 y 改成 ies。"
+  },
+  "sweets": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "sweet",
+        "meaning": "甜的；也可指糖果"
+      },
+      {
+        "letters": "-s",
+        "meaning": "复数词尾"
+      }
+    ],
+    "note": "英国英语里 a sweet 是一颗糖，sweets 是糖果。"
+  },
+  "milkshake": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "milk",
+        "meaning": "牛奶"
+      },
+      {
+        "letters": "shake",
+        "meaning": "摇动、混合"
+      }
+    ],
+    "note": "牛奶与配料摇匀制成的饮品 → 奶昔。"
+  },
+  "dish": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "d",
+        "meaning": "发 /d/"
+      },
+      {
+        "letters": "i",
+        "meaning": "发 /ɪ/"
+      },
+      {
+        "letters": "sh",
+        "meaning": "合起来发 /ʃ/"
+      }
+    ],
+    "note": "整个词可表示盘子，也可表示一道菜；sh 是发音组合。"
+  },
+  "goodies": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "good",
+        "meaning": "好的；词干的基础"
+      },
+      {
+        "letters": "ies",
+        "meaning": "goody 的 y 改成 ies，表示复数"
+      }
+    ],
+    "note": "单数 goody 可指好吃的东西或小礼物；goodies 是复数形式。"
+  },
+  "bake": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "b",
+        "meaning": "发 /b/"
+      },
+      {
+        "letters": "a",
+        "meaning": "在本词中发 /eɪ/"
+      },
+      {
+        "letters": "k",
+        "meaning": "发 /k/"
+      },
+      {
+        "letters": "e",
+        "meaning": "词尾不发音，与 a 构成 a…e 模式"
+      }
+    ],
+    "note": "整个词表示烘烤；末尾 e 不表示一种食物。"
+  },
+  "taste": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "t",
+        "meaning": "发 /t/"
+      },
+      {
+        "letters": "a",
+        "meaning": "这里发 /eɪ/"
+      },
+      {
+        "letters": "st",
+        "meaning": "发 /st/"
+      },
+      {
+        "letters": "e",
+        "meaning": "词尾不单独发音"
+      }
+    ],
+    "note": "整个词表示味道或品尝；a…e 帮助记读音。"
+  },
+  "feed": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "f",
+        "meaning": "发 /f/"
+      },
+      {
+        "letters": "ee",
+        "meaning": "合起来发 /iː/"
+      },
+      {
+        "letters": "d",
+        "meaning": "发 /d/"
+      }
+    ],
+    "note": "整个词表示喂养；过去式、过去分词是 fed。"
+  },
+  "sweater": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "sweat",
+        "meaning": "出汗"
+      },
+      {
+        "letters": "-er",
+        "meaning": "构成相关的人或物的名词"
+      }
+    ],
+    "note": "sweater 原指让人出汗的衣物，后来常指毛衣；这里 -er 指物，不是“出汗的人”。"
+  },
+  "glove": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "gl",
+        "meaning": "发 /ɡl/"
+      },
+      {
+        "letters": "o",
+        "meaning": "这里发 /ʌ/"
+      },
+      {
+        "letters": "ve",
+        "meaning": "发 /v/，e 不发音"
+      }
+    ],
+    "note": "整个词表示手套；不能因为结尾是 ove 就照搬 love 的词义。"
+  },
+  "raincoat": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "rain",
+        "meaning": "雨"
+      },
+      {
+        "letters": "coat",
+        "meaning": "外套"
+      }
+    ],
+    "note": "挡雨的外套 → 雨衣。"
+  },
+  "trousers": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "trou",
+        "meaning": "开头 /traʊ/"
+      },
+      {
+        "letters": "ser",
+        "meaning": "结尾 /zə/（英式）"
+      },
+      {
+        "letters": "-s",
+        "meaning": "这里发 /z/，常用复数形式"
+      }
+    ],
+    "note": "trousers 表示裤子，常说 a pair of trousers（一条裤子）；前两块只是拼读分组。"
+  },
+  "shorts": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "short",
+        "meaning": "短的"
+      },
+      {
+        "letters": "-s",
+        "meaning": "复数形式"
+      }
+    ],
+    "note": "shorts 表示短裤，常说 a pair of shorts。"
+  },
+  "sunglasses": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "sun",
+        "meaning": "太阳"
+      },
+      {
+        "letters": "glass",
+        "meaning": "玻璃；glasses 指眼镜"
+      },
+      {
+        "letters": "-es",
+        "meaning": "复数词尾，接在 ss 后"
+      }
+    ],
+    "note": "挡太阳光的眼镜 → 太阳镜；sun + glasses。"
+  },
+  "put on": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "put",
+        "meaning": "放、置"
+      },
+      {
+        "letters": "on",
+        "meaning": "在上面；本短语表示穿戴上"
+      }
+    ],
+    "note": "put on 表示穿上、戴上，强调动作；不是把每个字母单独翻译。"
+  },
+  "classmate": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "class",
+        "meaning": "班级"
+      },
+      {
+        "letters": "mate",
+        "meaning": "伙伴"
+      }
+    ],
+    "note": "同一个班的伙伴 → 同班同学。"
+  },
+  "history": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "his",
+        "meaning": "重读部分 /hɪs/"
+      },
+      {
+        "letters": "tory",
+        "meaning": "结尾 /təri/"
+      }
+    ],
+    "note": "整个词表示历史；不是 his（他的）+ story（故事），这样的拆法只能当联想，不能当词源。"
+  },
+  "physics": {
+    "kind": "词源提示",
+    "parts": [
+      {
+        "letters": "phys",
+        "meaning": "源自“自然”的希腊词根"
+      },
+      {
+        "letters": "ics",
+        "meaning": "学科类名词常见结尾"
+      }
+    ],
+    "note": "physics 表示物理学；这里末尾 s 不表示“很多个物理”。"
+  },
+  "geography": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "geo",
+        "meaning": "地球、土地，希腊词根"
+      },
+      {
+        "letters": "-graphy",
+        "meaning": "记述、描写"
+      }
+    ],
+    "note": "对地球的记述和研究 → 地理学；重音在第二音节。"
+  },
+  "chemistry": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "chem",
+        "meaning": "重读部分 /kem/"
+      },
+      {
+        "letters": "is",
+        "meaning": "中间 /ɪs/"
+      },
+      {
+        "letters": "try",
+        "meaning": "结尾 /tri/"
+      }
+    ],
+    "note": "整个词表示化学；try 在这里不表示“尝试”，这不是 chem + try 的语义组合。"
+  },
+  "paintbrush": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "paint",
+        "meaning": "颜料；绘画"
+      },
+      {
+        "letters": "brush",
+        "meaning": "刷子"
+      }
+    ],
+    "note": "用于绘画的刷子 → 画笔。"
+  },
+  "DVD": {
+    "kind": "缩写",
+    "parts": [
+      {
+        "letters": "D",
+        "meaning": "Digital，数字的"
+      },
+      {
+        "letters": "V",
+        "meaning": "Versatile，多用途的"
+      },
+      {
+        "letters": "D",
+        "meaning": "Disc，光盘"
+      }
+    ],
+    "note": "标准展开通常是 Digital Versatile Disc；早期也有 Digital Video Disc 的叫法。读字母名 D-V-D。"
+  },
+  "primary": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "prim",
+        "meaning": "第一、最初，拉丁词根"
+      },
+      {
+        "letters": "-ary",
+        "meaning": "……的，形容词后缀"
+      }
+    ],
+    "note": "primary 表示首要的、初级的；在 primary school 中表示初等教育阶段。"
+  },
+  "primary school": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "primary",
+        "meaning": "初级的、初等的"
+      },
+      {
+        "letters": "school",
+        "meaning": "学校"
+      }
+    ],
+    "note": "初等教育的学校 → 小学。"
+  },
+  "middle school": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "middle",
+        "meaning": "中间的"
+      },
+      {
+        "letters": "school",
+        "meaning": "学校"
+      }
+    ],
+    "note": "中等教育阶段的学校 → 中学；具体年级随地区教育制度变化。"
+  },
+  "postman": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "post",
+        "meaning": "邮政、邮件"
+      },
+      {
+        "letters": "man",
+        "meaning": "人、男子"
+      }
+    ],
+    "note": "递送邮件的人 → 邮递员；也可用 postwoman 或 postal worker。"
+  },
+  "sales assistant": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "sales",
+        "meaning": "销售（sale 的复数形式）"
+      },
+      {
+        "letters": "assistant",
+        "meaning": "助手"
+      }
+    ],
+    "note": "负责协助销售的人 → 售货员；assistant 与 assist（帮助）+ -ant（做某事的人）相关。"
+  },
+  "firefighter": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "fire",
+        "meaning": "火"
+      },
+      {
+        "letters": "fight",
+        "meaning": "对抗、搏斗"
+      },
+      {
+        "letters": "-er",
+        "meaning": "做这件事的人"
+      }
+    ],
+    "note": "与火灾作斗争的人 → 消防员。"
+  },
+  "cashier": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "cash",
+        "meaning": "现金"
+      },
+      {
+        "letters": "-ier",
+        "meaning": "本词构成人员名词的结尾"
+      }
+    ],
+    "note": "经手现金收付款的人 → 收银员；-ier 不是可以随意加到任何词后的规则。"
+  },
+  "actor": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "act",
+        "meaning": "表演、行动"
+      },
+      {
+        "letters": "-or",
+        "meaning": "做某事的人"
+      }
+    ],
+    "note": "从事表演的人 → 演员。"
+  },
+  "musician": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "music",
+        "meaning": "音乐"
+      },
+      {
+        "letters": "-ian",
+        "meaning": "从事某职业或活动的人"
+      }
+    ],
+    "note": "与音乐有关的专业人士 → 音乐家；加 -ian 后 c 在本词中读 /ʃ/。"
+  },
+  "presenter": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "present",
+        "meaning": "介绍、呈现、主持"
+      },
+      {
+        "letters": "-er",
+        "meaning": "做某事的人"
+      }
+    ],
+    "note": "介绍节目、主持节目的人 → 主持人；动词 present 重音在后面。"
+  },
+  "taikonaut": {
+    "kind": "词源提示",
+    "parts": [
+      {
+        "letters": "taiko",
+        "meaning": "取自汉语“太空”的拼音形式"
+      },
+      {
+        "letters": "-naut",
+        "meaning": "航行者，希腊来源词根"
+      }
+    ],
+    "note": "用于指中国航天员；taiko 不是英语中独立表示太空的普通单词。"
+  },
+  "neighbour": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "neigh",
+        "meaning": "重读部分 /neɪ/"
+      },
+      {
+        "letters": "bour",
+        "meaning": "结尾 /bə/（英式）"
+      }
+    ],
+    "note": "整个词表示邻居；这是英式拼写，美式常写 neighbor。neigh 在这里不表示“马嘶叫”。"
+  },
+  "restaurant": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "res",
+        "meaning": "开头重读部分"
+      },
+      {
+        "letters": "tau",
+        "meaning": "中间拼写块，读音常弱化"
+      },
+      {
+        "letters": "rant",
+        "meaning": "结尾拼写块"
+      }
+    ],
+    "note": "整个词表示餐馆，来自法语。英语读法有压缩音节的变化；这些拼写块不分别表示“休息”和“食物”。"
+  },
+  "theatre": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "the",
+        "meaning": "这里发 /θɪə/（英式）"
+      },
+      {
+        "letters": "atre",
+        "meaning": "结尾 /tə/（英式）"
+      }
+    ],
+    "note": "整个词表示剧院；英式 theatre、美式 theater。开头 the 不是冠词“这个”。"
+  },
+  "cinema": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "ci",
+        "meaning": "重读部分 /sɪ/"
+      },
+      {
+        "letters": "ne",
+        "meaning": "中间 /nə/"
+      },
+      {
+        "letters": "ma",
+        "meaning": "结尾 /mə/"
+      }
+    ],
+    "note": "整个词表示电影院；各块用于拼读，不独立表示“电影”和“建筑”。"
+  },
+  "museum": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "mu",
+        "meaning": "开头 /mjuː/"
+      },
+      {
+        "letters": "se",
+        "meaning": "重读部分 /ziː/"
+      },
+      {
+        "letters": "um",
+        "meaning": "结尾 /əm/"
+      }
+    ],
+    "note": "整个词表示博物馆；重音在 se 所在音节，不能拆成 muse + um 后任意解释。"
+  },
+  "airport": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "air",
+        "meaning": "空气、空中"
+      },
+      {
+        "letters": "port",
+        "meaning": "港、运输站点"
+      }
+    ],
+    "note": "空中交通的港口 → 机场。"
+  },
+  "factory": {
+    "kind": "词源提示",
+    "parts": [
+      {
+        "letters": "fact",
+        "meaning": "源自拉丁语“做、制造”的词根"
+      },
+      {
+        "letters": "ory",
+        "meaning": "与场所有关的名词结尾"
+      }
+    ],
+    "note": "制造东西的场所 → 工厂；fact 在这里不是按现代单词“事实”来解释。"
+  },
+  "station": {
+    "kind": "词源提示",
+    "parts": [
+      {
+        "letters": "stat",
+        "meaning": "源自拉丁语“站立、停驻”的词根"
+      },
+      {
+        "letters": "ion",
+        "meaning": "名词结尾"
+      }
+    ],
+    "note": "station 可指车站、站点；词根帮助联想停驻之处，不是 stat 的独立英语词义。"
+  },
+  "office building": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "office",
+        "meaning": "办公室"
+      },
+      {
+        "letters": "building",
+        "meaning": "建筑物、大楼"
+      }
+    ],
+    "note": "办公大楼；building 与 build（建造）+ -ing（构成相关名词）有关。"
+  },
+  "toilet": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "toi",
+        "meaning": "这里发 /tɔɪ/"
+      },
+      {
+        "letters": "let",
+        "meaning": "结尾 /lət/"
+      }
+    ],
+    "note": "整个词表示厕所或马桶；let 在这里不表示“让”。"
+  },
+  "tunnel": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "tun",
+        "meaning": "重读部分 /tʌn/"
+      },
+      {
+        "letters": "nel",
+        "meaning": "结尾 /əl/"
+      }
+    ],
+    "note": "整个词表示隧道；双写 nn 不等于两个独立的 n 音。"
+  },
+  "bicycle": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "bi-",
+        "meaning": "两个"
+      },
+      {
+        "letters": "cycle",
+        "meaning": "轮、循环"
+      }
+    ],
+    "note": "两个轮子的车 → 自行车；重音在 bi 所在音节。"
+  },
+  "helicopter": {
+    "kind": "词源提示",
+    "parts": [
+      {
+        "letters": "helico",
+        "meaning": "螺旋，希腊来源词根"
+      },
+      {
+        "letters": "pter",
+        "meaning": "翅膀，希腊来源词根"
+      }
+    ],
+    "note": "用旋转翼飞行的航空器 → 直升机；真实词源分组是 helico + pter，不是 heli + copter。"
+  },
+  "spaceship": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "space",
+        "meaning": "太空"
+      },
+      {
+        "letters": "ship",
+        "meaning": "船"
+      }
+    ],
+    "note": "在太空中航行的“船” → 宇宙飞船。"
+  },
+  "wheel": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "wh",
+        "meaning": "现代常见读法为 /w/"
+      },
+      {
+        "letters": "ee",
+        "meaning": "发 /iː/"
+      },
+      {
+        "letters": "l",
+        "meaning": "发 /l/"
+      }
+    ],
+    "note": "整个词表示轮子；ee 是元音组合。"
+  },
+  "abroad": {
+    "kind": "词源提示",
+    "parts": [
+      {
+        "letters": "a-",
+        "meaning": "历史上表示在、向的前缀"
+      },
+      {
+        "letters": "broad",
+        "meaning": "宽广、开阔"
+      }
+    ],
+    "note": "由“在开阔处、到外面”发展为“在国外、到国外”；不是 a（一个）+ broad 的普通短语。"
+  },
+  "go on a trip": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "go",
+        "meaning": "去"
+      },
+      {
+        "letters": "on",
+        "meaning": "进行、参与"
+      },
+      {
+        "letters": "a",
+        "meaning": "一次、一个"
+      },
+      {
+        "letters": "trip",
+        "meaning": "旅行"
+      }
+    ],
+    "note": "go on a trip = 去旅行；on a trip 是固定搭配。"
+  },
+  "all over the world": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "all",
+        "meaning": "全部"
+      },
+      {
+        "letters": "over",
+        "meaning": "遍及"
+      },
+      {
+        "letters": "the",
+        "meaning": "冠词，不必逐字翻译"
+      },
+      {
+        "letters": "world",
+        "meaning": "世界"
+      }
+    ],
+    "note": "all over = 遍及，合起来表示全世界。"
+  },
+  "earth": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "ear",
+        "meaning": "这里发 /ɜː/（英式）"
+      },
+      {
+        "letters": "th",
+        "meaning": "发 /θ/"
+      }
+    ],
+    "note": "整个词表示地球、土地；ear 在本词中不表示“耳朵”，也不按 ear 单独的读音读。"
+  },
+  "stone": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "st",
+        "meaning": "发 /st/"
+      },
+      {
+        "letters": "o",
+        "meaning": "在本词中发 /əʊ/"
+      },
+      {
+        "letters": "n",
+        "meaning": "发 /n/"
+      },
+      {
+        "letters": "e",
+        "meaning": "词尾不发音，与 o 构成 o…e"
+      }
+    ],
+    "note": "整个词表示石头。"
+  },
+  "island": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "is",
+        "meaning": "这里发 /aɪ/，s 不发音"
+      },
+      {
+        "letters": "land",
+        "meaning": "这里发 /lənd/"
+      }
+    ],
+    "note": "整个词表示岛屿；历史上不是 is（是）+ land（土地）的现代复合词。"
+  },
+  "stream": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "str",
+        "meaning": "辅音组合 /str/"
+      },
+      {
+        "letters": "ea",
+        "meaning": "这里发 /iː/"
+      },
+      {
+        "letters": "m",
+        "meaning": "发 /m/"
+      }
+    ],
+    "note": "整个词表示溪流；str、ea、m 用于拼读，没有独立的“水”义。"
+  },
+  "beach": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "b",
+        "meaning": "发 /b/"
+      },
+      {
+        "letters": "ea",
+        "meaning": "这里发 /iː/"
+      },
+      {
+        "letters": "ch",
+        "meaning": "发 /tʃ/"
+      }
+    ],
+    "note": "整个词表示海滩；ch 是两个字母组成的一个常见音。"
+  },
+  "sand": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "s",
+        "meaning": "发 /s/"
+      },
+      {
+        "letters": "a",
+        "meaning": "发 /æ/"
+      },
+      {
+        "letters": "nd",
+        "meaning": "发 /nd/"
+      }
+    ],
+    "note": "整个词表示沙子；sand 通常是不可数名词。"
+  },
+  "seed": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "s",
+        "meaning": "发 /s/"
+      },
+      {
+        "letters": "ee",
+        "meaning": "发 /iː/"
+      },
+      {
+        "letters": "d",
+        "meaning": "发 /d/"
+      }
+    ],
+    "note": "整个词表示种子；不要把 see（看见）+ d 当成真实构词。"
+  },
+  "bamboo": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "bam",
+        "meaning": "开头 /bæm/"
+      },
+      {
+        "letters": "boo",
+        "meaning": "重读结尾 /buː/"
+      }
+    ],
+    "note": "整个词表示竹子；oo 在这里发长元音 /uː/。"
+  },
+  "ground": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "gr",
+        "meaning": "发 /ɡr/"
+      },
+      {
+        "letters": "ou",
+        "meaning": "这里发 /aʊ/"
+      },
+      {
+        "letters": "nd",
+        "meaning": "发 /nd/"
+      }
+    ],
+    "note": "整个词表示地面；ou 是元音组合，nd 是辅音组合。"
+  },
+  "fire": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "f",
+        "meaning": "发 /f/"
+      },
+      {
+        "letters": "ire",
+        "meaning": "这里发 /aɪə/（英式）"
+      }
+    ],
+    "note": "整个词表示火、火灾；ire 是拼读块，不是“火”的后缀。"
+  },
+  "leaves": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "lea",
+        "meaning": "来自 leaf 的前半部分"
+      },
+      {
+        "letters": "ves",
+        "meaning": "leaf 的 f 改成 ves，表示复数"
+      }
+    ],
+    "note": "leaf（叶子）→ leaves（叶子们）；本词读 /liːvz/。leaves 也可能是 leave 的第三人称形式，要看语境。"
+  },
+  "gold": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "g",
+        "meaning": "发 /ɡ/"
+      },
+      {
+        "letters": "o",
+        "meaning": "这里发 /əʊ/"
+      },
+      {
+        "letters": "ld",
+        "meaning": "发 /ld/"
+      }
+    ],
+    "note": "整个词表示黄金或金色的；不由 go（去）和 ld 构成。"
+  },
+  "shine": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "sh",
+        "meaning": "发 /ʃ/"
+      },
+      {
+        "letters": "i",
+        "meaning": "这里发 /aɪ/"
+      },
+      {
+        "letters": "n",
+        "meaning": "发 /n/"
+      },
+      {
+        "letters": "e",
+        "meaning": "词尾不发音，与 i 构成 i…e"
+      }
+    ],
+    "note": "整个词表示发光、照耀。"
+  },
+  "capital": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "cap",
+        "meaning": "重读部分 /kæp/"
+      },
+      {
+        "letters": "i",
+        "meaning": "中间 /ɪ/"
+      },
+      {
+        "letters": "tal",
+        "meaning": "结尾 /təl/"
+      }
+    ],
+    "note": "整个词可表示首都；更深词源与“头”有关，但不是 cap（帽子）+ ital 的现代复合词。"
+  },
+  "country": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "coun",
+        "meaning": "重读部分 /kʌn/"
+      },
+      {
+        "letters": "try",
+        "meaning": "结尾 /tri/"
+      }
+    ],
+    "note": "整个词表示国家；ou 在这里读 /ʌ/，try 不表示“尝试”。"
+  },
+  "countryside": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "country",
+        "meaning": "乡村；也可表示国家"
+      },
+      {
+        "letters": "side",
+        "meaning": "地区、一带"
+      }
+    ],
+    "note": "country + side = 乡村地区、农村。"
+  },
+  "member state": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "member",
+        "meaning": "成员"
+      },
+      {
+        "letters": "state",
+        "meaning": "国家、州"
+      }
+    ],
+    "note": "加入某个组织的国家 → 成员国。"
+  },
+  "Russia": {
+    "kind": "专名",
+    "parts": [
+      {
+        "letters": "Rus",
+        "meaning": "名称中的开头拼写块"
+      },
+      {
+        "letters": "sia",
+        "meaning": "名称中的结尾拼写块"
+      }
+    ],
+    "note": "俄罗斯的英文名称；整体常读 /ˈrʌʃə/，ss 合起来在这里读 /ʃ/。名称不按普通词根强行翻译。"
+  },
+  "Russian": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "Russ",
+        "meaning": "与 Russia 对应的国名词干"
+      },
+      {
+        "letters": "ian",
+        "meaning": "国籍、语言或相关人的形容词/名词结尾"
+      }
+    ],
+    "note": "Russia → Russian；可表示俄罗斯的、俄罗斯人、俄语，不是直接在 Russia 后再加 ian。"
+  },
+  "French": {
+    "kind": "词形关联",
+    "parts": [
+      {
+        "letters": "Fr",
+        "meaning": "开头辅音组合 /fr/"
+      },
+      {
+        "letters": "e",
+        "meaning": "发 /e/"
+      },
+      {
+        "letters": "nch",
+        "meaning": "结尾 /ntʃ/"
+      }
+    ],
+    "note": "表示法国的、法国人或法语；与 France 有词形关联，但不是规则的 France + 后缀拼接。"
+  },
+  "Canada": {
+    "kind": "专名",
+    "parts": [
+      {
+        "letters": "Ca",
+        "meaning": "重读部分 /kæ/"
+      },
+      {
+        "letters": "na",
+        "meaning": "中间 /nə/"
+      },
+      {
+        "letters": "da",
+        "meaning": "结尾 /də/"
+      }
+    ],
+    "note": "加拿大的英文名称；各拼读块不分别代表地理特征。相关词是 Canadian。"
+  },
+  "Spain": {
+    "kind": "专名",
+    "parts": [
+      {
+        "letters": "Sp",
+        "meaning": "开头 /sp/"
+      },
+      {
+        "letters": "ai",
+        "meaning": "发 /eɪ/"
+      },
+      {
+        "letters": "n",
+        "meaning": "发 /n/"
+      }
+    ],
+    "note": "西班牙的英文名称；相关词是 Spanish。"
+  },
+  "stairs": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "stair",
+        "meaning": "一阶楼梯"
+      },
+      {
+        "letters": "-s",
+        "meaning": "复数词尾，发 /z/"
+      }
+    ],
+    "note": "stairs 常指整段楼梯；stair 中 air 发 /eə/（英式）。"
+  },
+  "ceiling": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "cei",
+        "meaning": "这里发 /siː/"
+      },
+      {
+        "letters": "ling",
+        "meaning": "结尾 /lɪŋ/"
+      }
+    ],
+    "note": "整个词表示天花板；cei 是特殊拼读组合，不能按字母名逐个读。ling 在这里不是表示“小东西”的后缀。"
+  },
+  "light": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "l",
+        "meaning": "发 /l/"
+      },
+      {
+        "letters": "igh",
+        "meaning": "合起来发 /aɪ/，gh 不另发音"
+      },
+      {
+        "letters": "t",
+        "meaning": "发 /t/"
+      }
+    ],
+    "note": "整个词可表示光、灯、轻的；不同词义要看语境。"
+  },
+  "bell": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "b",
+        "meaning": "发 /b/"
+      },
+      {
+        "letters": "e",
+        "meaning": "发 /e/"
+      },
+      {
+        "letters": "ll",
+        "meaning": "合起来发 /l/"
+      }
+    ],
+    "note": "整个词表示铃、钟；ll 通常不是两个 /l/。"
+  },
+  "Easter": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "Eas",
+        "meaning": "重读部分 /iːs/"
+      },
+      {
+        "letters": "ter",
+        "meaning": "结尾 /tə/（英式）"
+      }
+    ],
+    "note": "复活节的名称；不能把 east（东方）+ er 当成“东方的人”来解释这个节日。"
+  },
+  "Halloween": {
+    "kind": "词源提示",
+    "parts": [
+      {
+        "letters": "Hallow",
+        "meaning": "源自 hallow，圣者、神圣相关的词"
+      },
+      {
+        "letters": "een",
+        "meaning": "来自 e’en，即 even/evening（前夕）的历史缩写"
+      }
+    ],
+    "note": "名称来自 All Hallows’ Eve（诸圣节前夕）；现代拼写 Halloween 的结尾是 een。"
+  },
+  "Christmas": {
+    "kind": "词源提示",
+    "parts": [
+      {
+        "letters": "Christ",
+        "meaning": "基督"
+      },
+      {
+        "letters": "mas",
+        "meaning": "源自 Mass，弥撒、宗教礼仪"
+      }
+    ],
+    "note": "Christ + mas → 圣诞节；t 通常不发音，不要把 mas 解释成“更多”。"
+  },
+  "Thanksgiving": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "Thanks",
+        "meaning": "感谢"
+      },
+      {
+        "letters": "giving",
+        "meaning": "给予，give 去掉 e 加 -ing"
+      }
+    ],
+    "note": "“给予感谢” → 感恩节；giving 在这里是名词性形式。"
+  },
+  "the Spring Festival": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "the",
+        "meaning": "冠词"
+      },
+      {
+        "letters": "Spring",
+        "meaning": "春天"
+      },
+      {
+        "letters": "Festival",
+        "meaning": "节日"
+      }
+    ],
+    "note": "Spring Festival 是春节的常见英文名称；不用把 the 单独译成“这个”。"
+  },
+  "National Day": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "National",
+        "meaning": "国家的，nation（国家）+ -al（……的）"
+      },
+      {
+        "letters": "Day",
+        "meaning": "日、节日"
+      }
+    ],
+    "note": "国家的纪念日 → 国庆节。"
+  },
+  "festival": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "fes",
+        "meaning": "重读部分 /fes/"
+      },
+      {
+        "letters": "ti",
+        "meaning": "中间 /tɪ/"
+      },
+      {
+        "letters": "val",
+        "meaning": "结尾 /vəl/"
+      }
+    ],
+    "note": "整个词表示节日，词源与节庆有关；这些字母块用来拼读，不分别表示“节”和“日”。"
+  },
+  "firecracker": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "fire",
+        "meaning": "火"
+      },
+      {
+        "letters": "crack",
+        "meaning": "爆裂、噼啪声"
+      },
+      {
+        "letters": "-er",
+        "meaning": "构成相关物品名词"
+      }
+    ],
+    "note": "点燃后发出爆裂声的东西 → 爆竹。"
+  },
+  "dragon boat": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "dragon",
+        "meaning": "龙"
+      },
+      {
+        "letters": "boat",
+        "meaning": "船"
+      }
+    ],
+    "note": "外形或装饰像龙的船 → 龙舟。"
+  },
+  "present": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "pre",
+        "meaning": "重读部分 /pre/"
+      },
+      {
+        "letters": "sent",
+        "meaning": "结尾 /zənt/"
+      }
+    ],
+    "note": "作为名词“礼物”时重音在开头；作为动词“介绍、呈现”时常读 /prɪˈzent/。不是 pre + sent（送过）的简单组合。"
+  },
+  "trick or treat": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "trick",
+        "meaning": "恶作剧"
+      },
+      {
+        "letters": "or",
+        "meaning": "或者"
+      },
+      {
+        "letters": "treat",
+        "meaning": "款待、好吃的东西"
+      }
+    ],
+    "note": "万圣节讨糖用语，常意译为“不请吃就捣蛋”。"
+  },
+  "mask": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "m",
+        "meaning": "发 /m/"
+      },
+      {
+        "letters": "a",
+        "meaning": "这里英式常发 /ɑː/，美式常发 /æ/"
+      },
+      {
+        "letters": "sk",
+        "meaning": "发 /sk/"
+      }
+    ],
+    "note": "整个词表示面具；不是几个各有词义的词根。"
+  },
+  "traditional": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "tradition",
+        "meaning": "传统"
+      },
+      {
+        "letters": "-al",
+        "meaning": "……的，构成形容词"
+      }
+    ],
+    "note": "tradition + al = 传统的；tradition 的 tion 通常读 /ʃən/。"
+  },
+  "frightened": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "fright",
+        "meaning": "惊吓、恐惧"
+      },
+      {
+        "letters": "-en",
+        "meaning": "使变成，构成动词"
+      },
+      {
+        "letters": "-ed",
+        "meaning": "过去分词形式，表示受到某种影响"
+      }
+    ],
+    "note": "fright → frighten（使害怕）→ frightened（感到害怕的）；这里 -ed 读 /d/。"
+  },
+  "shy": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "sh",
+        "meaning": "发 /ʃ/"
+      },
+      {
+        "letters": "y",
+        "meaning": "这里发 /aɪ/"
+      }
+    ],
+    "note": "整个词表示害羞的；sh 是辅音组合，y 在这里充当元音。"
+  },
+  "scared": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "scare",
+        "meaning": "使害怕"
+      },
+      {
+        "letters": "-d",
+        "meaning": "以 e 结尾的动词加 d，构成过去式/过去分词"
+      }
+    ],
+    "note": "scared 表示感到害怕的；-d 读 /d/，不单独读一个音节。"
+  },
+  "afraid": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "a",
+        "meaning": "非重读 /ə/"
+      },
+      {
+        "letters": "fr",
+        "meaning": "辅音组合 /fr/"
+      },
+      {
+        "letters": "ai",
+        "meaning": "发 /eɪ/"
+      },
+      {
+        "letters": "d",
+        "meaning": "发 /d/"
+      }
+    ],
+    "note": "整个词表示害怕的；这里不按 a（一个）+ fraid 来解释。"
+  },
+  "bored": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "bore",
+        "meaning": "使厌烦"
+      },
+      {
+        "letters": "-d",
+        "meaning": "以 e 结尾加 d 的过去分词形式"
+      }
+    ],
+    "note": "bored 表示感到无聊的；boring 表示令人无聊的，二者用法不同。"
+  },
+  "proud": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "pr",
+        "meaning": "辅音组合 /pr/"
+      },
+      {
+        "letters": "ou",
+        "meaning": "这里发 /aʊ/"
+      },
+      {
+        "letters": "d",
+        "meaning": "发 /d/"
+      }
+    ],
+    "note": "整个词表示自豪的；常搭配 be proud of。"
+  },
+  "thirsty": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "thirst",
+        "meaning": "口渴、渴的感觉"
+      },
+      {
+        "letters": "-y",
+        "meaning": "具有……特征，构成形容词"
+      }
+    ],
+    "note": "thirst + y = 口渴的；thirst 中 th 发 /θ/。"
+  },
+  "pleased": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "please",
+        "meaning": "使高兴"
+      },
+      {
+        "letters": "-d",
+        "meaning": "以 e 结尾加 d 的过去分词形式"
+      }
+    ],
+    "note": "pleased 表示感到高兴的；s 在本词中读 /z/，末尾 d 读 /d/。"
+  },
+  "lazy": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "la",
+        "meaning": "重读部分 /leɪ/"
+      },
+      {
+        "letters": "zy",
+        "meaning": "结尾 /zi/"
+      }
+    ],
+    "note": "整个词表示懒惰的；可以和 laze（懒散地消磨时间）一起记，但 la、zy 在这里是拼读块，不各自表示词义。"
+  },
+  "naughty": {
+    "kind": "词源提示",
+    "parts": [
+      {
+        "letters": "naught",
+        "meaning": "古词，零、无，也曾与无价值相关"
+      },
+      {
+        "letters": "-y",
+        "meaning": "形容词结尾"
+      }
+    ],
+    "note": "词义经历史变化成为淘气的；不能简单把 naught 的现代“零”直接翻译进这个词。"
+  },
+  "kind": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "k",
+        "meaning": "发 /k/"
+      },
+      {
+        "letters": "i",
+        "meaning": "这里发 /aɪ/"
+      },
+      {
+        "letters": "nd",
+        "meaning": "发 /nd/"
+      }
+    ],
+    "note": "作为形容词表示友好的、善良的；作为名词也可表示种类。"
+  },
+  "careful": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "care",
+        "meaning": "关心、留意"
+      },
+      {
+        "letters": "-ful",
+        "meaning": "充满……、具有……特征"
+      }
+    ],
+    "note": "care + ful = 留意的、小心的；后缀 -ful 只有一个 l，不同于独立词 full。"
+  },
+  "smile": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "sm",
+        "meaning": "辅音组合 /sm/"
+      },
+      {
+        "letters": "i",
+        "meaning": "发 /aɪ/"
+      },
+      {
+        "letters": "l",
+        "meaning": "发 /l/"
+      },
+      {
+        "letters": "e",
+        "meaning": "词尾不发音，与 i 构成 i…e"
+      }
+    ],
+    "note": "整个词表示微笑。"
+  },
+  "laugh": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "l",
+        "meaning": "发 /l/"
+      },
+      {
+        "letters": "au",
+        "meaning": "这里英式发 /ɑː/，美式常发 /æ/"
+      },
+      {
+        "letters": "gh",
+        "meaning": "这里发 /f/"
+      }
+    ],
+    "note": "整个词表示笑；gh 在 laugh、cough 中发 /f/，在 light 中不发音。"
+  },
+  "cry": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "cr",
+        "meaning": "辅音组合 /kr/"
+      },
+      {
+        "letters": "y",
+        "meaning": "这里发 /aɪ/"
+      }
+    ],
+    "note": "整个词表示哭、喊；过去式 cried，y 改成 i 后加 ed。"
+  },
+  "feel": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "f",
+        "meaning": "发 /f/"
+      },
+      {
+        "letters": "ee",
+        "meaning": "发 /iː/"
+      },
+      {
+        "letters": "l",
+        "meaning": "发 /l/"
+      }
+    ],
+    "note": "整个词表示感觉、触摸；过去式和过去分词是 felt。"
+  },
+  "joy": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "j",
+        "meaning": "发 /dʒ/"
+      },
+      {
+        "letters": "oy",
+        "meaning": "合起来发 /ɔɪ/"
+      }
+    ],
+    "note": "整个词表示喜悦、乐趣；oy 是元音组合。"
+  },
+  "hope": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "h",
+        "meaning": "发 /h/"
+      },
+      {
+        "letters": "o",
+        "meaning": "发 /əʊ/"
+      },
+      {
+        "letters": "p",
+        "meaning": "发 /p/"
+      },
+      {
+        "letters": "e",
+        "meaning": "词尾不发音，与 o 构成 o…e"
+      }
+    ],
+    "note": "整个词表示希望；加 -ing 时写 hoping，不是 hopping。"
+  },
+  "wish": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "w",
+        "meaning": "发 /w/"
+      },
+      {
+        "letters": "i",
+        "meaning": "发 /ɪ/"
+      },
+      {
+        "letters": "sh",
+        "meaning": "合起来发 /ʃ/"
+      }
+    ],
+    "note": "整个词表示希望、愿望、祝愿。"
+  },
+  "worry": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "wor",
+        "meaning": "重读部分 /wʌr/"
+      },
+      {
+        "letters": "ry",
+        "meaning": "结尾 /i/"
+      }
+    ],
+    "note": "整个词表示担心；双写 rr 不代表两个独立的 r 音，过去式 worried。"
+  },
+  "miss": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "m",
+        "meaning": "发 /m/"
+      },
+      {
+        "letters": "i",
+        "meaning": "发 /ɪ/"
+      },
+      {
+        "letters": "ss",
+        "meaning": "合起来发 /s/"
+      }
+    ],
+    "note": "miss 可表示想念、错过；称呼 Miss 表示小姐，注意大写和语境。"
+  },
+  "enjoy": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "en-",
+        "meaning": "使处于某种状态，与本词历史构词有关"
+      },
+      {
+        "letters": "joy",
+        "meaning": "快乐、喜悦"
+      }
+    ],
+    "note": "enjoy 表示享受、喜欢；可以联系“从中得到快乐”，不是每个 en- 词都能机械翻译为“使”。"
+  },
+  "baseball": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "base",
+        "meaning": "垒、基地"
+      },
+      {
+        "letters": "ball",
+        "meaning": "球"
+      }
+    ],
+    "note": "围绕垒位进行的球类运动 → 棒球。"
+  },
+  "skating": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "skat",
+        "meaning": "skate 去掉词尾 e 后的部分"
+      },
+      {
+        "letters": "-ing",
+        "meaning": "进行的动作或活动"
+      }
+    ],
+    "note": "skate（滑冰）去 e + ing → skating，表示滑冰活动。"
+  },
+  "skip": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "sk",
+        "meaning": "辅音组合 /sk/"
+      },
+      {
+        "letters": "i",
+        "meaning": "发 /ɪ/"
+      },
+      {
+        "letters": "p",
+        "meaning": "发 /p/"
+      }
+    ],
+    "note": "整个词表示跳跃、跳绳；加 -ing 时双写 p：skipping。"
+  },
+  "ski": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "sk",
+        "meaning": "辅音组合 /sk/"
+      },
+      {
+        "letters": "i",
+        "meaning": "这里发 /iː/"
+      }
+    ],
+    "note": "整个词表示滑雪、滑雪板，来自借入词；i 不是按字母名读。"
+  },
+  "hide-and-seek": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "hide",
+        "meaning": "躲藏"
+      },
+      {
+        "letters": "and",
+        "meaning": "和"
+      },
+      {
+        "letters": "seek",
+        "meaning": "寻找"
+      }
+    ],
+    "note": "一方躲、一方找的游戏 → 捉迷藏；连字符连接整个游戏名。"
+  },
+  "catch": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "c",
+        "meaning": "发 /k/"
+      },
+      {
+        "letters": "a",
+        "meaning": "发 /æ/"
+      },
+      {
+        "letters": "tch",
+        "meaning": "三个字母合起来发 /tʃ/"
+      }
+    ],
+    "note": "整个词表示抓住；在游戏语境也可表示追人游戏。过去式 caught。"
+  },
+  "hide": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "h",
+        "meaning": "发 /h/"
+      },
+      {
+        "letters": "i",
+        "meaning": "发 /aɪ/"
+      },
+      {
+        "letters": "d",
+        "meaning": "发 /d/"
+      },
+      {
+        "letters": "e",
+        "meaning": "词尾不发音，与 i 构成 i…e"
+      }
+    ],
+    "note": "整个词表示躲藏；过去式 hid，过去分词 hidden。"
+  },
+  "seek": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "s",
+        "meaning": "发 /s/"
+      },
+      {
+        "letters": "ee",
+        "meaning": "发 /iː/"
+      },
+      {
+        "letters": "k",
+        "meaning": "发 /k/"
+      }
+    ],
+    "note": "整个词表示寻找；过去式和过去分词 sought。"
+  },
+  "clapping game": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "clapping",
+        "meaning": "拍手，clap 双写 p 加 -ing"
+      },
+      {
+        "letters": "game",
+        "meaning": "游戏"
+      }
+    ],
+    "note": "拍手配合节奏的游戏；clapping 的双 p 属于拼写变化，不是两个词根。"
+  },
+  "five-stones": {
+    "kind": "复合名称",
+    "parts": [
+      {
+        "letters": "five",
+        "meaning": "五"
+      },
+      {
+        "letters": "stone",
+        "meaning": "石头"
+      },
+      {
+        "letters": "-s",
+        "meaning": "复数词尾"
+      }
+    ],
+    "note": "用五块小石头玩的抛接游戏；连字符连接游戏名称。"
+  },
+  "goal": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "g",
+        "meaning": "发 /ɡ/"
+      },
+      {
+        "letters": "oa",
+        "meaning": "合起来发 /əʊ/"
+      },
+      {
+        "letters": "l",
+        "meaning": "发 /l/"
+      }
+    ],
+    "note": "整个词可表示目标、球门或进球得分，要根据句子判断。"
+  },
+  "team": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "t",
+        "meaning": "发 /t/"
+      },
+      {
+        "letters": "ea",
+        "meaning": "合起来发 /iː/"
+      },
+      {
+        "letters": "m",
+        "meaning": "发 /m/"
+      }
+    ],
+    "note": "整个词表示队、团队。"
+  },
+  "bat": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "b",
+        "meaning": "发 /b/"
+      },
+      {
+        "letters": "a",
+        "meaning": "发 /æ/"
+      },
+      {
+        "letters": "t",
+        "meaning": "发 /t/"
+      }
+    ],
+    "note": "本课表示球棒；也可表示蝙蝠，两种词义不能靠三个字母拆出来。"
+  },
+  "racing car": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "racing",
+        "meaning": "竞速、比赛，race 去 e 加 -ing"
+      },
+      {
+        "letters": "car",
+        "meaning": "汽车"
+      }
+    ],
+    "note": "用于竞速比赛的汽车 → 赛车。"
+  },
+  "doll": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "d",
+        "meaning": "发 /d/"
+      },
+      {
+        "letters": "o",
+        "meaning": "这里英式发 /ɒ/"
+      },
+      {
+        "letters": "ll",
+        "meaning": "合起来发 /l/"
+      }
+    ],
+    "note": "整个词表示玩偶；ll 不表示两个人偶。"
+  },
+  "model": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "mod",
+        "meaning": "重读部分 /mɒd/（英式）"
+      },
+      {
+        "letters": "el",
+        "meaning": "结尾 /əl/"
+      }
+    ],
+    "note": "整个词可表示模型、模范或模特；不能拆成 mode + l 来解释。"
+  },
+  "joke": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "j",
+        "meaning": "发 /dʒ/"
+      },
+      {
+        "letters": "o",
+        "meaning": "发 /əʊ/"
+      },
+      {
+        "letters": "k",
+        "meaning": "发 /k/"
+      },
+      {
+        "letters": "e",
+        "meaning": "词尾不发音，与 o 构成 o…e"
+      }
+    ],
+    "note": "整个词表示笑话、开玩笑。"
+  },
+  "cartoon": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "car",
+        "meaning": "开头 /kɑː/（英式）"
+      },
+      {
+        "letters": "toon",
+        "meaning": "重读结尾 /tuːn/"
+      }
+    ],
+    "note": "整个词表示漫画或动画片；不是 car（汽车）+ toon 的真实语义构词。"
+  },
+  "clown": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "cl",
+        "meaning": "辅音组合 /kl/"
+      },
+      {
+        "letters": "ow",
+        "meaning": "这里发 /aʊ/"
+      },
+      {
+        "letters": "n",
+        "meaning": "发 /n/"
+      }
+    ],
+    "note": "整个词表示小丑；ow 与 owl 中的 ow 读音相同。"
+  },
+  "hobby": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "hob",
+        "meaning": "重读部分 /hɒb/（英式）"
+      },
+      {
+        "letters": "by",
+        "meaning": "结尾 /i/"
+      }
+    ],
+    "note": "整个词表示爱好；复数 hobbies，y 改成 ies。"
+  },
+  "picnic": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "pic",
+        "meaning": "重读部分 /pɪk/"
+      },
+      {
+        "letters": "nic",
+        "meaning": "结尾 /nɪk/"
+      }
+    ],
+    "note": "整个词表示野餐，来自借入词；pic、nic 不分别表示“图片”和“吃饭”。"
+  },
+  "adventure": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "ad",
+        "meaning": "非重读开头 /əd/"
+      },
+      {
+        "letters": "ven",
+        "meaning": "重读部分 /ven/"
+      },
+      {
+        "letters": "ture",
+        "meaning": "结尾 /tʃə/（英式）"
+      }
+    ],
+    "note": "整个词表示冒险、冒险经历；ture 在这里是读音块，不单独表示“旅行”。"
+  },
+  "stories": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "stor",
+        "meaning": "story 去掉 y 后的部分"
+      },
+      {
+        "letters": "ies",
+        "meaning": "y 改成 ies，表示复数"
+      }
+    ],
+    "note": "story（故事）→ stories（故事们）；不是 store（商店）的复数。"
+  },
+  "pick": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "p",
+        "meaning": "发 /p/"
+      },
+      {
+        "letters": "i",
+        "meaning": "发 /ɪ/"
+      },
+      {
+        "letters": "ck",
+        "meaning": "合起来发 /k/"
+      }
+    ],
+    "note": "整个词表示挑选、采摘；ck 是两个字母表示一个 /k/。"
+  },
+  "stay": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "st",
+        "meaning": "辅音组合 /st/"
+      },
+      {
+        "letters": "ay",
+        "meaning": "发 /eɪ/"
+      }
+    ],
+    "note": "整个词表示停留、保持；ay 是元音组合。"
+  },
+  "hang": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "h",
+        "meaning": "发 /h/"
+      },
+      {
+        "letters": "a",
+        "meaning": "发 /æ/"
+      },
+      {
+        "letters": "ng",
+        "meaning": "合起来发 /ŋ/"
+      }
+    ],
+    "note": "整个词表示悬挂；普通“悬挂”的过去式和过去分词是 hung。"
+  },
+  "move": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "m",
+        "meaning": "发 /m/"
+      },
+      {
+        "letters": "o",
+        "meaning": "这里发 /uː/"
+      },
+      {
+        "letters": "ve",
+        "meaning": "发 /v/，e 不发音"
+      }
+    ],
+    "note": "整个词表示移动；o…e 在本词中不按 stone 的 /əʊ/ 读。"
+  },
+  "grab": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "gr",
+        "meaning": "辅音组合 /ɡr/"
+      },
+      {
+        "letters": "a",
+        "meaning": "发 /æ/"
+      },
+      {
+        "letters": "b",
+        "meaning": "发 /b/"
+      }
+    ],
+    "note": "整个词表示抓住；过去式 grabbed，双写 b 加 ed。"
+  },
+  "bump": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "b",
+        "meaning": "发 /b/"
+      },
+      {
+        "letters": "u",
+        "meaning": "发 /ʌ/"
+      },
+      {
+        "letters": "mp",
+        "meaning": "辅音组合 /mp/"
+      }
+    ],
+    "note": "整个词表示碰撞；可联系碰撞声音，但字母块不是词根。"
+  },
+  "follow": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "fol",
+        "meaning": "重读部分 /fɒl/（英式）"
+      },
+      {
+        "letters": "low",
+        "meaning": "结尾 /əʊ/"
+      }
+    ],
+    "note": "整个词表示跟随、遵循；不是 fall + low，也不是“低处”。"
+  },
+  "happen": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "hap",
+        "meaning": "重读部分 /hæp/"
+      },
+      {
+        "letters": "pen",
+        "meaning": "结尾 /ən/"
+      }
+    ],
+    "note": "整个词表示发生；结尾 pen 在这里不表示钢笔。"
+  },
+  "wave": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "w",
+        "meaning": "发 /w/"
+      },
+      {
+        "letters": "a",
+        "meaning": "发 /eɪ/"
+      },
+      {
+        "letters": "v",
+        "meaning": "发 /v/"
+      },
+      {
+        "letters": "e",
+        "meaning": "词尾不发音，与 a 构成 a…e"
+      }
+    ],
+    "note": "整个词表示挥手，也可表示波浪。"
+  },
+  "get": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "g",
+        "meaning": "发 /ɡ/"
+      },
+      {
+        "letters": "e",
+        "meaning": "发 /e/"
+      },
+      {
+        "letters": "t",
+        "meaning": "发 /t/"
+      }
+    ],
+    "note": "整个词可表示得到、拿、到达；过去式 got。"
+  },
+  "get out": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "get",
+        "meaning": "到、变得；本搭配构成离开的动作"
+      },
+      {
+        "letters": "out",
+        "meaning": "在外、向外"
+      }
+    ],
+    "note": "get out 表示出去、离开；具体语气要看句子。"
+  },
+  "fall": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "f",
+        "meaning": "发 /f/"
+      },
+      {
+        "letters": "a",
+        "meaning": "这里英式发 /ɔː/"
+      },
+      {
+        "letters": "ll",
+        "meaning": "合起来发 /l/"
+      }
+    ],
+    "note": "整个词表示落下、跌倒；过去式 fell，过去分词 fallen。"
+  },
+  "fly away": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "fly",
+        "meaning": "飞"
+      },
+      {
+        "letters": "away",
+        "meaning": "离开、远离"
+      }
+    ],
+    "note": "fly away = 飞走。"
+  },
+  "fall off": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "fall",
+        "meaning": "落下、跌落"
+      },
+      {
+        "letters": "off",
+        "meaning": "离开接触面"
+      }
+    ],
+    "note": "fall off 表示从某物上掉下来，如 fall off a bike。"
+  },
+  "fall over": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "fall",
+        "meaning": "跌、倒"
+      },
+      {
+        "letters": "over",
+        "meaning": "翻倒、倒向一边"
+      }
+    ],
+    "note": "fall over = 跌倒、摔倒，侧重失去平衡。"
+  },
+  "take down": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "take",
+        "meaning": "拿、取"
+      },
+      {
+        "letters": "down",
+        "meaning": "向下"
+      }
+    ],
+    "note": "take down = 取下；还可表示记下，要看语境。"
+  },
+  "take away": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "take",
+        "meaning": "拿、取"
+      },
+      {
+        "letters": "away",
+        "meaning": "离开、远离"
+      }
+    ],
+    "note": "take away = 拿走、移走。"
+  },
+  "hurry up": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "hurry",
+        "meaning": "赶忙、匆忙"
+      },
+      {
+        "letters": "up",
+        "meaning": "在此加强动作，是搭配成分"
+      }
+    ],
+    "note": "hurry up = 赶快；不能把 up 一律译成“向上”。"
+  },
+  "tidy up": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "tidy",
+        "meaning": "整理；整齐的"
+      },
+      {
+        "letters": "up",
+        "meaning": "在此表示整理完成，是搭配成分"
+      }
+    ],
+    "note": "tidy up = 收拾、整理。"
+  },
+  "keep on": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "keep",
+        "meaning": "保持、继续"
+      },
+      {
+        "letters": "on",
+        "meaning": "持续下去"
+      }
+    ],
+    "note": "keep on = 继续；常接动词 -ing 形式，如 keep on reading。"
+  },
+  "spoil": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "sp",
+        "meaning": "辅音组合 /sp/"
+      },
+      {
+        "letters": "oi",
+        "meaning": "发 /ɔɪ/"
+      },
+      {
+        "letters": "l",
+        "meaning": "发 /l/"
+      }
+    ],
+    "note": "整个词表示破坏、宠坏；过去式可用 spoiled 或 spoilt。"
+  },
+  "broken": {
+    "kind": "不规则词形",
+    "parts": [
+      {
+        "letters": "brok",
+        "meaning": "与 break / broke 相关的变化词干"
+      },
+      {
+        "letters": "en",
+        "meaning": "本词过去分词的结尾"
+      }
+    ],
+    "note": "break → broke → broken；broken 表示被弄坏的，不是 break 直接加 en。"
+  },
+  "north": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "n",
+        "meaning": "发 /n/"
+      },
+      {
+        "letters": "or",
+        "meaning": "这里发 /ɔː/（英式）"
+      },
+      {
+        "letters": "th",
+        "meaning": "发 /θ/"
+      }
+    ],
+    "note": "整个词表示北、北方；th 是清辅音组合。"
+  },
+  "south": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "s",
+        "meaning": "发 /s/"
+      },
+      {
+        "letters": "ou",
+        "meaning": "这里发 /aʊ/"
+      },
+      {
+        "letters": "th",
+        "meaning": "发 /θ/"
+      }
+    ],
+    "note": "整个词表示南、南方；ou 与 north 中的 or 读法不同。"
+  },
+  "left": {
+    "kind": "拼读/词形",
+    "parts": [
+      {
+        "letters": "l",
+        "meaning": "发 /l/"
+      },
+      {
+        "letters": "e",
+        "meaning": "发 /e/"
+      },
+      {
+        "letters": "ft",
+        "meaning": "辅音组合 /ft/"
+      }
+    ],
+    "note": "可表示左边、向左；也可是不规则 leave 的过去式/过去分词，两种用法要区分。"
+  },
+  "outside": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "out",
+        "meaning": "外、在外"
+      },
+      {
+        "letters": "side",
+        "meaning": "一边、侧面"
+      }
+    ],
+    "note": "outside = 外面、在外面；与 inside（里面）成对记。"
+  },
+  "turn": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "t",
+        "meaning": "发 /t/"
+      },
+      {
+        "letters": "ur",
+        "meaning": "这里发 /ɜː/（英式）"
+      },
+      {
+        "letters": "n",
+        "meaning": "发 /n/"
+      }
+    ],
+    "note": "整个词表示转动、转向；ur 是元音拼读组合。"
+  },
+  "turn left": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "turn",
+        "meaning": "转向"
+      },
+      {
+        "letters": "left",
+        "meaning": "左边"
+      }
+    ],
+    "note": "turn left = 向左转。"
+  },
+  "turn right": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "turn",
+        "meaning": "转向"
+      },
+      {
+        "letters": "right",
+        "meaning": "右边"
+      }
+    ],
+    "note": "turn right = 向右转；right 在这里不表示“正确”。"
+  },
+  "turn back": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "turn",
+        "meaning": "转向"
+      },
+      {
+        "letters": "back",
+        "meaning": "向后、回去"
+      }
+    ],
+    "note": "turn back = 转回去、往回走。"
+  },
+  "turn around": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "turn",
+        "meaning": "转动"
+      },
+      {
+        "letters": "around",
+        "meaning": "绕、到另一方向"
+      }
+    ],
+    "note": "turn around = 转身、回转。"
+  },
+  "go straight on": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "go",
+        "meaning": "走、前进"
+      },
+      {
+        "letters": "straight",
+        "meaning": "直地、笔直地"
+      },
+      {
+        "letters": "on",
+        "meaning": "继续向前"
+      }
+    ],
+    "note": "go straight on = 一直往前走。"
+  },
+  "around": {
+    "kind": "词源提示",
+    "parts": [
+      {
+        "letters": "a-",
+        "meaning": "历史上表示在、向的前缀"
+      },
+      {
+        "letters": "round",
+        "meaning": "圆的；绕圈"
+      }
+    ],
+    "note": "around 表示围绕、到处、转向另一边；这是历史构词提示，不是 a（一个）+ round 的自由短语。"
+  },
+  "in a row": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "in",
+        "meaning": "在……中、成某种排列"
+      },
+      {
+        "letters": "a",
+        "meaning": "一"
+      },
+      {
+        "letters": "row",
+        "meaning": "排、行"
+      }
+    ],
+    "note": "in a row = 成一排；也可表示连续地。"
+  },
+  "temperature": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "tem",
+        "meaning": "重读开头 /tem/"
+      },
+      {
+        "letters": "per",
+        "meaning": "弱读拼写块"
+      },
+      {
+        "letters": "a",
+        "meaning": "中间弱读拼写块"
+      },
+      {
+        "letters": "ture",
+        "meaning": "结尾常读 /tʃə/（英式）"
+      }
+    ],
+    "note": "整个词表示温度；实际读音常压缩为 /ˈtemprətʃə/，拼写块不一定一块对应一个独立音节。"
+  },
+  "warm": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "w",
+        "meaning": "发 /w/"
+      },
+      {
+        "letters": "ar",
+        "meaning": "在本词中发 /ɔː/（英式）"
+      },
+      {
+        "letters": "m",
+        "meaning": "发 /m/"
+      }
+    ],
+    "note": "整个词表示温暖的；w 后的 ar 在本词里不照 car 的读音读。"
+  },
+  "wet": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "w",
+        "meaning": "发 /w/"
+      },
+      {
+        "letters": "e",
+        "meaning": "发 /e/"
+      },
+      {
+        "letters": "t",
+        "meaning": "发 /t/"
+      }
+    ],
+    "note": "整个词表示湿的。"
+  },
+  "dry": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "dr",
+        "meaning": "辅音组合 /dr/"
+      },
+      {
+        "letters": "y",
+        "meaning": "这里发 /aɪ/"
+      }
+    ],
+    "note": "整个词表示干的；与 wet（湿的）成对记。"
+  },
+  "dark": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "d",
+        "meaning": "发 /d/"
+      },
+      {
+        "letters": "ar",
+        "meaning": "发 /ɑː/（英式）"
+      },
+      {
+        "letters": "k",
+        "meaning": "发 /k/"
+      }
+    ],
+    "note": "整个词表示黑暗的、深色的；ar 是拼读组合。"
+  },
+  "brightly": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "bright",
+        "meaning": "明亮的"
+      },
+      {
+        "letters": "-ly",
+        "meaning": "……地，常构成副词"
+      }
+    ],
+    "note": "bright + ly = 明亮地；bright 中 igh 发 /aɪ/，gh 不另发音。"
+  },
+  "messy": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "mess",
+        "meaning": "杂乱、乱七八糟的状态"
+      },
+      {
+        "letters": "-y",
+        "meaning": "具有……特征，构成形容词"
+      }
+    ],
+    "note": "mess + y = 凌乱的。"
+  },
+  "tidy": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "ti",
+        "meaning": "重读部分 /taɪ/"
+      },
+      {
+        "letters": "dy",
+        "meaning": "结尾 /di/"
+      }
+    ],
+    "note": "整个词表示整齐的、整理；这里不是常用独立词 tid + y 的规则构词。"
+  },
+  "simple": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "sim",
+        "meaning": "重读部分 /sɪm/"
+      },
+      {
+        "letters": "ple",
+        "meaning": "结尾 /pəl/"
+      }
+    ],
+    "note": "整个词表示简单的；用来形容人时也可能表示单纯或头脑简单，要注意语境。"
+  },
+  "strange": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "str",
+        "meaning": "辅音组合 /str/"
+      },
+      {
+        "letters": "a",
+        "meaning": "这里发 /eɪ/"
+      },
+      {
+        "letters": "nge",
+        "meaning": "这里发 /ndʒ/"
+      }
+    ],
+    "note": "整个词表示奇怪的、陌生的；结尾 ge 在这里读 /dʒ/。"
+  },
+  "scary": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "scar",
+        "meaning": "scare 去掉词尾 e 后的部分"
+      },
+      {
+        "letters": "-y",
+        "meaning": "具有……特征，形容词后缀"
+      }
+    ],
+    "note": "scare（使害怕）去 e 加 y → scary（吓人的）；不是 scar（伤疤）+ y 的语义构词。"
+  },
+  "interesting": {
+    "kind": "词根词缀",
+    "parts": [
+      {
+        "letters": "interest",
+        "meaning": "使感兴趣；兴趣"
+      },
+      {
+        "letters": "-ing",
+        "meaning": "此处构成“令人……的”形容词"
+      }
+    ],
+    "note": "interesting = 令人感兴趣的；interested = 感到感兴趣的，两者不同。"
+  },
+  "message": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "mes",
+        "meaning": "重读部分 /mes/"
+      },
+      {
+        "letters": "sage",
+        "meaning": "结尾 /ɪdʒ/"
+      }
+    ],
+    "note": "整个词表示消息、口信；sage 在这里不是“圣人”，也不是独立词根。"
+  },
+  "reply": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "re",
+        "meaning": "非重读部分 /rɪ/"
+      },
+      {
+        "letters": "ply",
+        "meaning": "重读部分 /plaɪ/"
+      }
+    ],
+    "note": "整个词表示回答、答复；不能按现代 ply 的常见词义硬译。复数/第三人称 replies。"
+  },
+  "email": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "e",
+        "meaning": "electronic（电子的）的缩写"
+      },
+      {
+        "letters": "mail",
+        "meaning": "邮件"
+      }
+    ],
+    "note": "e + mail = 电子邮件；也可写 e-mail。"
+  },
+  "e-card": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "e",
+        "meaning": "electronic（电子的）的缩写"
+      },
+      {
+        "letters": "card",
+        "meaning": "卡片、贺卡"
+      }
+    ],
+    "note": "电子形式的贺卡 → 电子贺卡。"
+  },
+  "stamp": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "st",
+        "meaning": "辅音组合 /st/"
+      },
+      {
+        "letters": "a",
+        "meaning": "发 /æ/"
+      },
+      {
+        "letters": "mp",
+        "meaning": "辅音组合 /mp/"
+      }
+    ],
+    "note": "整个词可表示邮票或跺脚；根据句子判断。"
+  },
+  "regards": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "regard",
+        "meaning": "关心、尊重、问候相关的词"
+      },
+      {
+        "letters": "-s",
+        "meaning": "此用法常采用复数形式"
+      }
+    ],
+    "note": "regards 在信件结尾表示问候，如 Best regards；不能逐字译为“许多看”。"
+  },
+  "a lot": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "a",
+        "meaning": "一、一个"
+      },
+      {
+        "letters": "lot",
+        "meaning": "大量、一批"
+      }
+    ],
+    "note": "a lot 表示很多、很大程度上；修饰名词时常用 a lot of。"
+  },
+  "lots of": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "lots",
+        "meaning": "大量，lot + s"
+      },
+      {
+        "letters": "of",
+        "meaning": "……的，连接后面的事物"
+      }
+    ],
+    "note": "lots of + 名词 = 许多、大量。"
+  },
+  "more than": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "more",
+        "meaning": "更多"
+      },
+      {
+        "letters": "than",
+        "meaning": "比、超过的比较连接词"
+      }
+    ],
+    "note": "more than + 数量 = 超过某数量。"
+  },
+  "half": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "h",
+        "meaning": "发 /h/"
+      },
+      {
+        "letters": "a",
+        "meaning": "这里英式发 /ɑː/"
+      },
+      {
+        "letters": "l",
+        "meaning": "本词中不发音"
+      },
+      {
+        "letters": "f",
+        "meaning": "发 /f/"
+      }
+    ],
+    "note": "整个词表示一半；复数 halves，f 改为 ves。"
+  },
+  "piece": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "p",
+        "meaning": "发 /p/"
+      },
+      {
+        "letters": "ie",
+        "meaning": "这里发 /iː/"
+      },
+      {
+        "letters": "ce",
+        "meaning": "这里发 /s/，e 不单独发音"
+      }
+    ],
+    "note": "整个词表示一片、一块、一件；a piece of 是常见量词搭配。"
+  },
+  "quarter": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "qu",
+        "meaning": "合起来发 /kw/"
+      },
+      {
+        "letters": "ar",
+        "meaning": "这里发 /ɔː/（英式）"
+      },
+      {
+        "letters": "ter",
+        "meaning": "结尾 /tə/（英式）"
+      }
+    ],
+    "note": "整个词表示四分之一，也可指一刻钟；一小时的四分之一是 15 分钟。"
+  },
+  "all": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "a",
+        "meaning": "这里英式发 /ɔː/"
+      },
+      {
+        "letters": "ll",
+        "meaning": "合起来发 /l/"
+      }
+    ],
+    "note": "整个词表示全部、所有；ll 不表示“两份全部”。"
+  },
+  "another": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "an",
+        "meaning": "一个，历史上与不定冠词有关"
+      },
+      {
+        "letters": "other",
+        "meaning": "其他的、另外的"
+      }
+    ],
+    "note": "an + other 合为 another，表示另一个、再一个。"
+  },
+  "almost": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "al",
+        "meaning": "来自 all 的历史简化形式，表示全、完全"
+      },
+      {
+        "letters": "most",
+        "meaning": "大部分、最多"
+      }
+    ],
+    "note": "由历史组合发展为“几乎”；不要把 al 当成现代独立单词。"
+  },
+  "nobody": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "no",
+        "meaning": "没有"
+      },
+      {
+        "letters": "body",
+        "meaning": "人（本词中的用法）"
+      }
+    ],
+    "note": "no + body = 没有人；body 在这里不是只指身体。"
+  },
+  "those": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "th",
+        "meaning": "这里发 /ð/，有声"
+      },
+      {
+        "letters": "ose",
+        "meaning": "这里发 /əʊz/，e 不单独发音"
+      }
+    ],
+    "note": "整个词表示那些，是 that 的复数对应形式；不是 those 加了复数后缀。"
+  },
+  "wherever": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "wher",
+        "meaning": "来自 where（哪里），合词时省去一个 e"
+      },
+      {
+        "letters": "ever",
+        "meaning": "在此加强为无论、任何时候/情况下"
+      }
+    ],
+    "note": "where + ever 合成 wherever（两个相邻 e 合为一个）= 无论在哪里。"
+  },
+  "as": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "a",
+        "meaning": "强读时发 /æ/"
+      },
+      {
+        "letters": "s",
+        "meaning": "这里发 /z/"
+      }
+    ],
+    "note": "整个词可表示像、当……时、因为等；在句子中常弱读 /əz/。"
+  },
+  "indeed": {
+    "kind": "复合词",
+    "parts": [
+      {
+        "letters": "in",
+        "meaning": "在"
+      },
+      {
+        "letters": "deed",
+        "meaning": "行动、事实"
+      }
+    ],
+    "note": "由 in deed（在事实上、实际中）合成，现代表示确实、的确。"
+  },
+  "past": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "p",
+        "meaning": "发 /p/"
+      },
+      {
+        "letters": "a",
+        "meaning": "英式常发 /ɑː/，美式常发 /æ/"
+      },
+      {
+        "letters": "st",
+        "meaning": "辅音组合 /st/"
+      }
+    ],
+    "note": "整个词可表示过去的、经过、晚于某时间；不要和 passed 的拼写混淆。"
+  },
+  "pound": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "p",
+        "meaning": "发 /p/"
+      },
+      {
+        "letters": "ou",
+        "meaning": "这里发 /aʊ/"
+      },
+      {
+        "letters": "nd",
+        "meaning": "辅音组合 /nd/"
+      }
+    ],
+    "note": "本课表示英镑；也可表示重量单位磅，含义随语境变化。"
+  },
+  "miaow": {
+    "kind": "拟声",
+    "parts": [
+      {
+        "letters": "mi",
+        "meaning": "开头声音部分"
+      },
+      {
+        "letters": "aow",
+        "meaning": "模仿猫叫的滑动元音部分"
+      }
+    ],
+    "note": "英式常写 miaow，美式常写 meow；整体模仿猫叫，不是两个分别有词义的词根。"
+  },
+  "roar": {
+    "kind": "拟声/拼读",
+    "parts": [
+      {
+        "letters": "r",
+        "meaning": "发 /r/"
+      },
+      {
+        "letters": "oar",
+        "meaning": "这里发 /ɔː/（英式）"
+      }
+    ],
+    "note": "整个词表示吼叫，声音联想帮助记忆；oar 在这里不表示“桨”。"
+  },
+  "woof": {
+    "kind": "拟声/拼读",
+    "parts": [
+      {
+        "letters": "w",
+        "meaning": "发 /w/"
+      },
+      {
+        "letters": "oo",
+        "meaning": "这里常发 /ʊ/"
+      },
+      {
+        "letters": "f",
+        "meaning": "发 /f/"
+      }
+    ],
+    "note": "整体模仿狗叫；发音和元音长短有变体，没有“狗 + 叫”的语义字母块。"
+  },
+  "tweet": {
+    "kind": "拟声/拼读",
+    "parts": [
+      {
+        "letters": "tw",
+        "meaning": "辅音组合 /tw/"
+      },
+      {
+        "letters": "ee",
+        "meaning": "发 /iː/"
+      },
+      {
+        "letters": "t",
+        "meaning": "发 /t/"
+      }
+    ],
+    "note": "整个词模仿鸟的啾啾声；ee 是读音组合。"
+  },
+  "crunch": {
+    "kind": "拟声/拼读",
+    "parts": [
+      {
+        "letters": "cr",
+        "meaning": "辅音组合 /kr/"
+      },
+      {
+        "letters": "u",
+        "meaning": "发 /ʌ/"
+      },
+      {
+        "letters": "nch",
+        "meaning": "结尾 /ntʃ/"
+      }
+    ],
+    "note": "整个词表示嘎吱声、咬碎时的响声；可用声音联想，但不是词根拼接。"
+  },
+  "beep": {
+    "kind": "拟声/拼读",
+    "parts": [
+      {
+        "letters": "b",
+        "meaning": "发 /b/"
+      },
+      {
+        "letters": "ee",
+        "meaning": "发 /iː/"
+      },
+      {
+        "letters": "p",
+        "meaning": "发 /p/"
+      }
+    ],
+    "note": "整个词模仿电子提示或喇叭的嘟声。"
+  },
+  "aargh": {
+    "kind": "拟声",
+    "parts": [
+      {
+        "letters": "aa",
+        "meaning": "拉长的啊声"
+      },
+      {
+        "letters": "rgh",
+        "meaning": "感叹声结尾的拼写形式"
+      }
+    ],
+    "note": "表示惊恐、痛苦或烦恼的叫声，常见整体读法近 /ɑː/；rgh 不按普通单词逐个字母读。"
+  },
+  "chug": {
+    "kind": "拟声/拼读",
+    "parts": [
+      {
+        "letters": "ch",
+        "meaning": "发 /tʃ/"
+      },
+      {
+        "letters": "u",
+        "meaning": "发 /ʌ/"
+      },
+      {
+        "letters": "g",
+        "meaning": "发 /ɡ/"
+      }
+    ],
+    "note": "整个词模仿发动机有节奏的咔嚓或突突声。"
+  },
+  "hm": {
+    "kind": "拟声",
+    "parts": [
+      {
+        "letters": "h",
+        "meaning": "感叹声音的起始拼写"
+      },
+      {
+        "letters": "m",
+        "meaning": "闭嘴发出的鼻音部分"
+      }
+    ],
+    "note": "hm 表示思考、犹豫的“嗯”；读法依语气变化，不按字母名 H-M 读。"
+  },
+  "mm": {
+    "kind": "拟声",
+    "parts": [
+      {
+        "letters": "mm",
+        "meaning": "整体表示持续的鼻音 /mː/"
+      }
+    ],
+    "note": "常表示“嗯”、赞许或思考；它不是能拆出两个独立含义的普通词。"
+  },
+  "hip, hip, hooray": {
+    "kind": "口号",
+    "parts": [
+      {
+        "letters": "hip",
+        "meaning": "欢呼的引导感叹词"
+      },
+      {
+        "letters": "hip",
+        "meaning": "重复一次形成节奏"
+      },
+      {
+        "letters": "hooray",
+        "meaning": "好哇、万岁"
+      }
+    ],
+    "note": "整句是齐声欢呼口号；hip 在这里不表示臀部。"
+  },
+  "hooray": {
+    "kind": "拟声/拼读",
+    "parts": [
+      {
+        "letters": "hoo",
+        "meaning": "开头 /hʊ/"
+      },
+      {
+        "letters": "ray",
+        "meaning": "重读部分 /reɪ/"
+      }
+    ],
+    "note": "整体是喜悦的欢呼声；ray 在这里不表示“射线”。"
+  },
+  "ooh": {
+    "kind": "拟声",
+    "parts": [
+      {
+        "letters": "ooh",
+        "meaning": "整体常读 /uː/"
+      }
+    ],
+    "note": "表示惊讶、赞叹等情绪的拉长声音；h 不需要单独读出来。"
+  },
+  "tick-tock": {
+    "kind": "拟声",
+    "parts": [
+      {
+        "letters": "tick",
+        "meaning": "较高的滴声"
+      },
+      {
+        "letters": "tock",
+        "meaning": "较低的答声"
+      }
+    ],
+    "note": "两段声音交替模仿钟表走动；不是语义词根相加。"
+  },
+  "sh": {
+    "kind": "拟声",
+    "parts": [
+      {
+        "letters": "sh",
+        "meaning": "两个字母合起来表示 /ʃ/"
+      }
+    ],
+    "note": "嘘声，用于提醒安静；这是一个发音组合，无需再强拆。"
+  },
+  "whoops": {
+    "kind": "拟声/拼读",
+    "parts": [
+      {
+        "letters": "wh",
+        "meaning": "这里发 /w/"
+      },
+      {
+        "letters": "oo",
+        "meaning": "这里常发 /ʊ/"
+      },
+      {
+        "letters": "ps",
+        "meaning": "辅音组合 /ps/"
+      }
+    ],
+    "note": "用于小失误或意外时的“哎呀”；不是 who（谁）的复数。"
+  },
+  "wow": {
+    "kind": "拟声/拼读",
+    "parts": [
+      {
+        "letters": "w",
+        "meaning": "开头 /w/"
+      },
+      {
+        "letters": "ow",
+        "meaning": "这里发 /aʊ/"
+      }
+    ],
+    "note": "整个词表示惊叹的“哇”；声音组合不各自带词义。"
+  },
+  "cheer": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "ch",
+        "meaning": "发 /tʃ/"
+      },
+      {
+        "letters": "eer",
+        "meaning": "这里发 /ɪə/（英式）"
+      }
+    ],
+    "note": "整个词表示欢呼、喝彩；eer 是拼读组合。"
+  },
+  "clap": {
+    "kind": "拼读",
+    "parts": [
+      {
+        "letters": "cl",
+        "meaning": "辅音组合 /kl/"
+      },
+      {
+        "letters": "a",
+        "meaning": "发 /æ/"
+      },
+      {
+        "letters": "p",
+        "meaning": "发 /p/"
+      }
+    ],
+    "note": "整个词表示拍手；过去式 clapped，进行形式 clapping，均双写 p。"
+  },
+  "excuse me": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "excuse",
+        "meaning": "原谅、宽恕；这里是礼貌用语"
+      },
+      {
+        "letters": "me",
+        "meaning": "我，宾格形式"
+      }
+    ],
+    "note": "excuse me 可表示劳驾、请原谅，用于引起注意或轻微打扰；excuse 作动词结尾读 /z/。"
+  },
+  "See you!": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "See",
+        "meaning": "看见、见面"
+      },
+      {
+        "letters": "you",
+        "meaning": "你、你们"
+      }
+    ],
+    "note": "See you! 意为回头见、再见；是告别用语，不能只译成“看见你”。"
+  },
+  "of course": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "of",
+        "meaning": "本固定表达中的连接成分"
+      },
+      {
+        "letters": "course",
+        "meaning": "过程、路线；此处构成固定短语"
+      }
+    ],
+    "note": "of course 是整体固定用语，表示当然；不要按“……的课程”来翻译。"
+  },
+  "all right": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "all",
+        "meaning": "全部"
+      },
+      {
+        "letters": "right",
+        "meaning": "正确的、好的"
+      }
+    ],
+    "note": "all right 合起来表示好、行、没问题；right 在这里不是“右边”。"
+  },
+  "How about...?": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "How",
+        "meaning": "怎样"
+      },
+      {
+        "letters": "about",
+        "meaning": "关于、对于"
+      }
+    ],
+    "note": "How about + 名词或动词 -ing 用来提出建议、询问意见：……怎么样？省略号是待补充内容。"
+  },
+  "What's the weather like?": {
+    "kind": "句型",
+    "parts": [
+      {
+        "letters": "What",
+        "meaning": "什么"
+      },
+      {
+        "letters": "'s",
+        "meaning": "is 的缩写"
+      },
+      {
+        "letters": "the",
+        "meaning": "冠词"
+      },
+      {
+        "letters": "weather",
+        "meaning": "天气"
+      },
+      {
+        "letters": "like",
+        "meaning": "像、是什么样的"
+      }
+    ],
+    "note": "What is the weather like? = 天气怎么样？like 在这个句型中不是动词“喜欢”。"
+  },
+  "once upon a time": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "once",
+        "meaning": "曾经、从前"
+      },
+      {
+        "letters": "upon",
+        "meaning": "在……时候的旧式用法"
+      },
+      {
+        "letters": "a",
+        "meaning": "一个"
+      },
+      {
+        "letters": "time",
+        "meaning": "时间、时候"
+      }
+    ],
+    "note": "固定故事开头“从前”；upon 在这里不是普通位置上的“在上面”。"
+  },
+  "have fun": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "have",
+        "meaning": "有、经历；本搭配表示享受"
+      },
+      {
+        "letters": "fun",
+        "meaning": "乐趣"
+      }
+    ],
+    "note": "have fun = 玩得开心；fun 通常不可数。"
+  },
+  "have a good time": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "have",
+        "meaning": "度过、经历"
+      },
+      {
+        "letters": "a",
+        "meaning": "一段"
+      },
+      {
+        "letters": "good",
+        "meaning": "好的、愉快的"
+      },
+      {
+        "letters": "time",
+        "meaning": "时间、时光"
+      }
+    ],
+    "note": "have a good time = 过得愉快、玩得开心。"
+  },
+  "has got": {
+    "kind": "词形/短语",
+    "parts": [
+      {
+        "letters": "has",
+        "meaning": "have 的第三人称单数形式"
+      },
+      {
+        "letters": "got",
+        "meaning": "get 的过去分词，在本固定搭配中使用"
+      }
+    ],
+    "note": "has got 表示有，用于 he/she/it 等主语；此处不要把 got 单独翻译成“得到了”。"
+  },
+  "have got": {
+    "kind": "词形/短语",
+    "parts": [
+      {
+        "letters": "have",
+        "meaning": "有，助动词/搭配成分"
+      },
+      {
+        "letters": "got",
+        "meaning": "get 的过去分词，在本固定搭配中使用"
+      }
+    ],
+    "note": "have got 表示有；在英式英语中很常见，不按两个词逐字硬译。"
+  },
+  "go out": {
+    "kind": "短语",
+    "parts": [
+      {
+        "letters": "go",
+        "meaning": "去、走"
+      },
+      {
+        "letters": "out",
+        "meaning": "向外"
+      }
+    ],
+    "note": "go out = 外出、出去。"
+  },
+  "taught": {
+    "kind": "不规则词形",
+    "parts": [
+      {
+        "letters": "t",
+        "meaning": "发 /t/"
+      },
+      {
+        "letters": "augh",
+        "meaning": "这里发 /ɔː/（英式）"
+      },
+      {
+        "letters": "t",
+        "meaning": "发 /t/"
+      }
+    ],
+    "note": "teach → taught → taught；taught 是“教”的过去式/过去分词，augh 不是过去式后缀。"
+  },
+  "spent": {
+    "kind": "不规则词形",
+    "parts": [
+      {
+        "letters": "sp",
+        "meaning": "辅音组合 /sp/"
+      },
+      {
+        "letters": "e",
+        "meaning": "发 /e/"
+      },
+      {
+        "letters": "nt",
+        "meaning": "辅音组合 /nt/"
+      }
+    ],
+    "note": "spend → spent → spent；末尾 d 变成 t，不是加 ed。可表示度过或花费。"
+  },
+  "learnt": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "learn",
+        "meaning": "学习"
+      },
+      {
+        "letters": "-t",
+        "meaning": "本词表示过去式/过去分词的变化结尾"
+      }
+    ],
+    "note": "learn → learnt / learned；两种形式都存在，learnt 较常见于英式英语。"
+  },
+  "heard": {
+    "kind": "不规则词形",
+    "parts": [
+      {
+        "letters": "hear",
+        "meaning": "听见；本词中读音也发生变化"
+      },
+      {
+        "letters": "-d",
+        "meaning": "本词过去式/过去分词拼写的结尾"
+      }
+    ],
+    "note": "hear /hɪə/ → heard /hɜːd/（英式）；不是所有动词都能直接加 d，元音变化必须一起记。"
+  },
+  "struck": {
+    "kind": "不规则词形",
+    "parts": [
+      {
+        "letters": "str",
+        "meaning": "辅音组合 /str/"
+      },
+      {
+        "letters": "u",
+        "meaning": "发 /ʌ/"
+      },
+      {
+        "letters": "ck",
+        "meaning": "合起来发 /k/"
+      }
+    ],
+    "note": "strike → struck → struck；表示撞击、击打的过去形式，没有独立的过去式字母后缀。"
+  },
+  "tied": {
+    "kind": "词形变化",
+    "parts": [
+      {
+        "letters": "tie",
+        "meaning": "系、扎"
+      },
+      {
+        "letters": "-d",
+        "meaning": "以 e 结尾的动词加 d，形成过去式/过去分词"
+      }
+    ],
+    "note": "tie → tied；这里 ie 保留，读 /taɪd/。加 -ing 则改为 tying。"
+  },
+  "gone": {
+    "kind": "不规则词形",
+    "parts": [
+      {
+        "letters": "g",
+        "meaning": "发 /ɡ/"
+      },
+      {
+        "letters": "o",
+        "meaning": "这里英式常发 /ɒ/"
+      },
+      {
+        "letters": "ne",
+        "meaning": "结尾 /n/，e 不发音"
+      }
+    ],
+    "note": "go → went → gone；gone 是过去分词，也可表示离去的，不是 go + ne 后缀。"
+  },
+  "born": {
+    "kind": "不规则词形",
+    "parts": [
+      {
+        "letters": "b",
+        "meaning": "发 /b/"
+      },
+      {
+        "letters": "or",
+        "meaning": "发 /ɔː/（英式）"
+      },
+      {
+        "letters": "n",
+        "meaning": "发 /n/"
+      }
+    ],
+    "note": "born 与 bear 的过去分词有关，be born 表示出生；常记作 was/were born。不是 bor + n 的规则构词。"
+  }
+}
