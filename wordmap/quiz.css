@@ -45,6 +45,7 @@ body{padding-top:max(20px,env(safe-area-inset-top));padding-bottom:max(60px,env(
 .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));align-items:start}
 .word-entry{min-width:0;display:flex;flex-direction:column;gap:4px}
 .word-entry .word-card{width:100%;flex:none}
+.word-entry .tip-card{grid-column:auto;min-width:0}
 .word-analysis{border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--paper);font-size:13px;overflow-wrap:anywhere}
 .word-analysis summary{cursor:pointer;min-height:var(--control-height);padding:10px 12px;line-height:1.6;color:var(--brand)}
 .word-analysis summary:focus-visible{outline:3px solid var(--quiz-focus);outline-offset:-3px}
